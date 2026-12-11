@@ -96,6 +96,8 @@ Corrections are welcome, especially where a rule, portal or procedure has change
 
 This repository is provided for general educational purposes. It is not legal, tax, financial or investment advice, and it does not create any professional relationship. Property law and procedure in Pakistan vary by province and authority and change over time. My Property does not verify the title, approval status or condition of any property mentioned by users or third parties. Always do your own verification and take professional advice before entering a transaction.
 
-## Licence
+## License
 
-Content is shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it with attribution to My Property and a link to https://www.myproperty.com.pk.
+The documentation in this repository is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode). See [LICENSE](LICENSE). You may share and adapt it, including commercially, with attribution to My Property, a link to https://www.myproperty.com.pk, and an indication of any changes.
+
+The My Property name, logo and other trademarks are **not** licensed for reuse under CC BY 4.0 or otherwise, and attribution does not imply endorsement by My Property.
